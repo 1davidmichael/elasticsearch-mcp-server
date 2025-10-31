@@ -9,6 +9,7 @@ from src.tools.alias import AliasTools
 from src.tools.cluster import ClusterTools
 from src.tools.data_stream import DataStreamTools
 from src.tools.document import DocumentTools
+from src.tools.esql import EsqlTools
 from src.tools.general import GeneralTools
 from src.tools.index import IndexTools
 from src.tools.register import ToolsRegister
@@ -48,6 +49,7 @@ class SearchMCPServer:
             AliasTools,
             DataStreamTools,
             GeneralTools,
+            EsqlTools,
         ]        
         # Register all tools
         register.register_all_tools(tool_classes)

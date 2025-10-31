@@ -4,10 +4,11 @@ from src.clients.common.alias import AliasClient
 from src.clients.common.cluster import ClusterClient
 from src.clients.common.data_stream import DataStreamClient
 from src.clients.common.document import DocumentClient
+from src.clients.common.esql import EsqlClient
 from src.clients.common.general import GeneralClient
 from src.clients.common.index import IndexClient
 
-class SearchClient(IndexClient, DocumentClient, ClusterClient, AliasClient, DataStreamClient, GeneralClient):
+class SearchClient(IndexClient, DocumentClient, ClusterClient, AliasClient, DataStreamClient, GeneralClient, EsqlClient):
     """
     Unified search client that combines all search functionality.
     
